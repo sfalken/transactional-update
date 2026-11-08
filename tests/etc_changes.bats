@@ -8,7 +8,7 @@ setup() {
 	mockdir_new_etc="$(mktemp --directory /tmp/transactional-update.synctest.newdir.XXXX)"
 	mockdir_syncpoint="$(mktemp --directory /tmp/transactional-update.synctest.syncdir.XXXX)"
 
-	totest="../dracut/transactional-update-sync-etc-state"
+	totest="${TOTEST:-../dracut/transactional-update-sync-etc-state}"
 
 	umask 022
 }
